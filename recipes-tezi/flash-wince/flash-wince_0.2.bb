@@ -2,7 +2,7 @@ DESCRIPTION = "Toradex WinCE raw NAND flashing utility"
 
 HOMEPAGE = "http://www.toradex.com"
 
-LICENSE = "Proprietary"
+LICENSE = "LicenseRef-Proprietary"
 LIC_FILES_CHKSUM = "file://flash-wince.c;beginline=2;endline=6;md5=6f49165cd70d5a6f743fce9338c73a12"
 
 SRC_URI = "git://github.com/toradex/flash-wince.git;branch=master;protocol=https"
