@@ -9,7 +9,7 @@ SRC_URI = "git://github.com/toradex/qt-tezi.git;branch=${SRCBRANCH};protocol=htt
     file://udhcpd.conf \
 "
 
-SRCREV = "4f4306ca7db8aa3aab077653b4b4cdaeab68c05a"
+SRCREV = "add082f403d172d43834d892ab5d68211fad0cac"
 SRCBRANCH = "master"
 LIC_FILES_CHKSUM = "file://LICENSE.txt;md5=41609b911f0c746afdabad42336840b5"
 
