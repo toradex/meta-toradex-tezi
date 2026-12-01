@@ -18,28 +18,28 @@
         "meta-freescale": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "0d494991c90f33a16b9a39cd11bc817518aada03",
+                "rev": "85a637ed920a2bfa313c1d4ef279d54a41d73536",
                 "uri": "https://github.com/Freescale/meta-freescale.git"
             }
         },
         "meta-lts-mixins": {
             "git-remote": {
                 "branch": "wrynose/linux-firmware",
-                "rev": "71dfb81bd98f59ca2127d39b100ecbb8ce1e0ba3",
+                "rev": "fcfc28dc7b71da5de548d1069a422a682afd2c1e",
                 "uri": "https://git.yoctoproject.org/meta-lts-mixins"
             }
         },
         "meta-openembedded": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "c734c2cb9713dbd6d50697a9f6c25ebdf3ae589e",
+                "rev": "c0fcd7cca3760ef24e087ac4a31b8f357cb204da",
                 "uri": "https://git.openembedded.org/meta-openembedded"
             }
         },
         "meta-qcom": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "8ffb7378387b6d641abccde5e0e0387cb2ff4036",
+                "rev": "85b8dce0b9454f3767f1134cb6f97a2ff1b62fbe",
                 "uri": "https://github.com/qualcomm-linux/meta-qcom.git"
             }
         },
@@ -53,28 +53,28 @@
         "meta-ti": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "066a7c440c0b241bca045133ec8cb5e506d49d98",
+                "rev": "06c8a2a00684d88aba4719f646c51b44c1424b76",
                 "uri": "https://git.yoctoproject.org/meta-ti"
             }
         },
         "meta-toradex-bsp": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "wrynose-8.0",
+                "rev": "wrynose-8.1",
                 "uri": "https://git.toradex.com/meta-toradex-bsp.git"
             }
         },
         "meta-toradex-tezi": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "wrynose-8.0",
+                "rev": "wrynose-8.1",
                 "uri": "https://github.com/toradex/meta-toradex-tezi.git"
             }
         },
         "openembedded-core": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "ae5a301091f5b0574ea7444aab40b309b6d9f3f2",
+                "rev": "1dc4b90903b014a610c753ce0cc65b343a17796b",
                 "uri": "https://git.openembedded.org/openembedded-core"
             }
         }
