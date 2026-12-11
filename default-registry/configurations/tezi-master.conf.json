@@ -116,6 +116,7 @@
                             "machine/colibri-imx7",
                             "machine/colibri-imx8x",
                             "machine/lino-imx93",
+                            "machine/toradex-osm-imx91",
                             "machine/toradex-osm-imx93",
                             "machine/toradex-osm-imx95",
                             "machine/toradex-smarc-imx8mp",
